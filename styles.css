@@ -787,3 +787,12 @@ body:has(.eqg-home) main.content {
   line-height: 1.2 !important;
   color: var(--navy);
 }
+
+.grandala-caption {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--teal);
+  text-align: center;
+  margin-top: 0.5rem;
+}
