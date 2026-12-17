@@ -796,3 +796,38 @@ body:has(.eqg-home) main.content {
   text-align: center;
   margin-top: 0.5rem;
 }
+
+/* Alumni section */
+.alumni-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.alumni-card {
+  text-align: center;
+  min-width: 0;
+}
+
+.alumni-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+.alumni-card h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--navy);
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 750px) {
+  .alumni-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
