@@ -831,3 +831,363 @@ body:has(.eqg-home) main.content {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+
+
+/* =========================================
+   FINAL RESPONSIVE OVERRIDES
+   ========================================= */
+
+/* TABLETS */
+@media (min-width: 701px) and (max-width: 1100px) {
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "hero hero"
+      "architecture evolution"
+      "geneflow geneflow";
+    column-gap: 1.5rem;
+    row-gap: 2rem;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(2.8rem, 6vw, 4rem);
+  }
+
+  .panel h2,
+  .hero-grid .panel h2 {
+    white-space: normal;
+    font-size: 1.1rem !important;
+  }
+
+  .evolution img {
+    width: 100%;
+    transform: none;
+  }
+
+  .gene-flow-section {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+}
+
+
+/* MOBILE PHONES */
+@media (max-width: 700px) {
+
+  /* NAVIGATION */
+  .navbar {
+    padding: 0.4rem 0.8rem !important;
+    min-height: 60px;
+  }
+
+  .navbar-container {
+    flex-wrap: nowrap !important;
+    min-width: 0;
+  }
+
+  .navbar-brand-container {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    min-width: 0;
+    flex: 1 1 auto;
+    overflow: hidden;
+  }
+
+  .navbar .navbar-brand img {
+    height: 42px;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .navbar-brand-container a.navbar-brand:not(.navbar-brand-logo) {
+    display: none !important;
+  }
+
+  .navbar-brand-container a.navbar-brand-logo {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* HOMEPAGE WIDTH */
+  .eqg-home {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    padding: 1.5rem 1.25rem 3rem;
+    margin: 0;
+  }
+
+  /* STACK THE MAIN SECTIONS */
+  .hero-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    width: 100%;
+    margin: 0;
+  }
+
+  .hero-copy,
+  .architecture,
+  .evolution,
+  .gene-flow-section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    grid-area: auto;
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  /* HERO TYPOGRAPHY */
+  .hero-copy {
+    padding: 0;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(2rem, 7vw, 2.5rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    margin: 0.5rem 0 1.2rem;
+    overflow-wrap: normal;
+  }
+
+  .red-rule {
+    margin: 1.2rem 0;
+  }
+
+  .research-question {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    max-width: 100%;
+  }
+
+  .research-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .research-button {
+    display: inline-flex;
+    width: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem 1rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+  }
+
+  /* SCIENTIFIC PANELS */
+  .panel {
+    padding: 0;
+    margin: 0;
+  }
+
+  .panel h2,
+  .hero-grid .panel h2 {
+    font-size: 1.15rem !important;
+    line-height: 1.35;
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+
+  .panel-subtitle,
+  .evolution-description {
+    font-size: 0.65rem;
+    line-height: 1.5;
+    white-space: normal;
+  }
+
+  .architecture img,
+  .evolution img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    transform: none;
+  }
+
+  /* GENE FLOW */
+  .gene-flow-section {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .gene-flow {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* GRANDALA AND QUOTE */
+  .bottom-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    padding: 1rem 0;
+    margin-top: 1.5rem;
+    box-sizing: border-box;
+  }
+
+  .grandala,
+  .bottom-section .quote-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .grandala-image {
+    display: block;
+    width: 85%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .grandala-caption {
+    text-align: center;
+  }
+
+  .quote-rule {
+    width: 60px;
+    height: 2px;
+    margin: 0 auto 1rem;
+  }
+
+  .quote-text {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .quote-author {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  /* PREVENT HORIZONTAL OVERFLOW */
+  .eqg-home img {
+    max-width: 100%;
+  }
+}
+
+
+/* VERY SMALL PHONES */
+@media (max-width: 380px) {
+
+  .eqg-home {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .hero-copy h1 {
+    font-size: 1.85rem;
+  }
+
+  .research-button {
+    font-size: 0.65rem;
+    padding: 0.8rem;
+  }
+}
+
+
+/* MOBILE NAVBAR: retain logo, lab name and tagline */
+
+@media (max-width: 700px) {
+
+  .navbar {
+    background: var(--paper) !important;
+    padding: 0.5rem 0.65rem !important;
+    min-height: 76px;
+  }
+
+  .navbar-container {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+
+  .navbar-brand-container {
+    display: flex !important;
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0 auto 0 0 !important;
+    align-items: center !important;
+    gap: 0.4rem;
+    overflow: visible;
+  }
+
+  /* Smaller logo */
+  .navbar-brand-container .navbar-brand-logo img {
+    height: 34px !important;
+    width: auto !important;
+    max-height: none !important;
+  }
+
+  /* Restore lab name */
+  .navbar-brand-container a.navbar-brand:not(.navbar-brand-logo) {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 0.72rem !important;
+    line-height: 1.2;
+    white-space: normal;
+  }
+
+  /* Keep the tagline beneath the name */
+  .navbar-brand-container a.navbar-brand:not(.navbar-brand-logo)::after {
+    display: block !important;
+    align-self: flex-start;
+    font-size: 0.39rem !important;
+    letter-spacing: 0.045em;
+    line-height: 1.4;
+    margin-top: 0.2rem;
+    white-space: normal;
+    max-width: 155px;
+  }
+
+  /* Make hamburger icon black */
+  .navbar-toggler {
+    border-color: var(--navy) !important;
+    padding: 0.25rem 0.4rem !important;
+  }
+
+  .navbar-toggler-icon {
+    filter: brightness(0);
+  }
+
+  /* Make search icon black */
+  .quarto-search-button,
+  .quarto-search-button svg,
+  .navbar .aa-SubmitIcon {
+    color: var(--navy) !important;
+    fill: var(--navy) !important;
+    filter: brightness(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar-brand-container a.navbar-brand:not(.navbar-brand-logo)::after {
+    max-width: none !important;
+    white-space: nowrap !important;
+    font-size: 0.36rem !important;
+    letter-spacing: 0.035em !important;
+  }
+}
